@@ -1,4 +1,4 @@
-# Publishes every push to the dev branch as a GitHub pre-release of "CarBridge Dev"
+# Publishes every push to the dev branch as a GitHub pre-release of "AA Megane Dev"
 # (org.carbridge.dev), which installs next to the release build. Uses the release signing
 # secrets, like release.yml. Keeps the newest few dev pre-releases and deletes older ones.
 name: Dev build
@@ -58,17 +58,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           version="$(sed -n 's/.*versionName = "\(.*\)".*/\1/p' patcher/build.gradle.kts)-dev.${{ github.run_number }}"
-          out="CarBridge-Dev-$version.apk"
+          out="AA-Megane-Dev-$version.apk"
           cp patcher/build/outputs/apk/dev/patcher-dev.apk "$out"
           {
-            echo "Development build of \`dev\` at $GITHUB_SHA. Installs as CarBridge Dev next to CarBridge; may be unstable."
+            echo "Development build of \`dev\` at $GITHUB_SHA. Installs as AA Megane Dev next to CarBridge; may be unstable."
             echo
             echo "## Changes since the last release"
             echo
             scripts/changelog-section.sh Unreleased
           } > notes.md
           gh release create "v$version" "$out" --target "$GITHUB_SHA" --prerelease --latest=false \
-            --title "CarBridge Dev $version" --notes-file notes.md
+            --title "AA Megane Dev $version" --notes-file notes.md
 
       - name: Delete older dev pre-releases
         env:
