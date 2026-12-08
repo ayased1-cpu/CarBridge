@@ -77,7 +77,7 @@ internal fun SignHeader(onSettings: () -> Unit, onAbout: () -> Unit) {
                 stringResource(R.string.app_name),
                 style = MaterialTheme.typography.displaySmall,
                 color = signs.onGuide,
-                // One line even for "CarBridge Dev" or a long translation; shrink rather than wrap
+                // One line even for "AA Megane Dev" or a long translation; shrink rather than wrap
                 maxLines = 1,
                 autoSize = TextAutoSize.StepBased(minFontSize = 22.sp, maxFontSize = MaterialTheme.typography.displaySmall.fontSize),
                 modifier = Modifier.weight(1f).semantics { heading() },
