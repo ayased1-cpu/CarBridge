@@ -1,10 +1,10 @@
 <resources>
-    <string name="app_name">CarBridge</string>
+    <string name="app_name">AA Megane</string>
 
     <!-- General -->
-    <string name="tagline">Put the apps on your phone on your car\'s screen.</string>
+    <string name="tagline">Bring your phone apps to your Android Auto screen.</string>
     <string name="settings">Settings</string>
-    <string name="about_cd">About CarBridge</string>
+    <string name="about_cd">About AA Megane</string>
     <string name="details">Details</string>
     <string name="close">Close</string>
     <string name="cancel">Cancel</string>
