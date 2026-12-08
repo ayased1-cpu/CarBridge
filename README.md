@@ -1,4 +1,6 @@
-# CarBridge
+# AA Megane
+
+> AA Megane is a GPL-3.0 fork of [CarBridge](https://github.com/jmwerk/CarBridge). It keeps the upstream license and attribution while developing its own app identity. The repository and inherited package identifiers remain unchanged for now.
 
 An original GPL-3.0 Android app that makes a car copy of an installed app so Android Auto lists
 it and runs its full interface on the car display while parked. Patching, signing and installing
