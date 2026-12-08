@@ -55,7 +55,9 @@ backup exists only in a file the user saves, sealed with a recovery code shown o
 
 ## Brand Commitments
 
-Name: CarBridge. App ID `org.carbridge`.
+Name: AA Megane. Current app ID: `org.carbridge` (inherited from upstream); dev builds use `org.carbridge.dev`. Choose a distinct application ID before an independent public release to avoid overwriting the upstream app.
+
+Upstream: GPL-3.0 fork of [CarBridge](https://github.com/jmwerk/CarBridge). Preserve the upstream license and required copyright notices.
 
 ## Evidence on Hand
 
